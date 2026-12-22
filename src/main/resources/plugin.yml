@@ -1,0 +1,12 @@
+name: SpearBosses
+version: 1.0
+main: dev.spearbosses.SpearBosses
+api-version: '26.4'
+commands:
+  spearboss:
+    description: Admin command to give spears and summon items
+    usage: /spearboss <give|summon> <tier> [player]
+    permission: spearboss.admin
+permissions:
+  spearboss.admin:
+    default: op
