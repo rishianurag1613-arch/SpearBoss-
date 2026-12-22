@@ -1,0 +1,11 @@
+build.gradle.kts
+settings.gradle.kts
+.github/workflows/build.yml
+src/main/resources/plugin.yml
+src/main/java/dev/spearbosses/SpearBosses.java
+src/main/java/dev/spearbosses/SpearTier.java
+src/main/java/dev/spearbosses/SpearItems.java
+src/main/java/dev/spearbosses/SummonRecipes.java
+src/main/java/dev/spearbosses/BossManager.java
+src/main/java/dev/spearbosses/AdminCommand.java
+src/main/java/dev/spearbosses/AbilityListener.java
